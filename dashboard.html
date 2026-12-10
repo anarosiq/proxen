@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard — PROXEN</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/dashboard.css"></head>
+<body data-page="dashboard"><div class="app">
+<aside class="sidebar" id="sidebar"><a class="logo" href="index.html"><span class="logo-mark"></span>PROXEN</a>
+<a class="side-link" href="dashboard.html" aria-current="page"><i data-i="home"></i>Dashboard</a>
+<a class="side-link" href="curriculo.html"><i data-i="folder"></i>My Resumes</a>
+<button class="side-link" data-soon="AI Analysis"><i data-i="sparkles"></i>AI Analysis</button>
+<button class="side-link" data-soon="Job Matcher"><i data-i="target"></i>Job Matcher</button>
+<button class="side-link" data-soon="Profile"><i data-i="user"></i>Profile</button>
+<button class="side-link" data-soon="Settings"><i data-i="settings"></i>Settings</button>
+<a class="side-link logout" href="index.html"><i data-i="logout"></i>Logout</a></aside>
+<main class="main"><div class="topbar"><button class="menu-btn" id="menuBtn" aria-label="Open menu"><i data-i="menu"></i></button>
+<div><h1 id="greeting">Welcome</h1><p>Here is your career overview.</p></div><span class="badge">Sample data</span></div>
+<section class="stats" aria-label="Statistics"><div class="panel stat"><span>Total resumes</span><strong>3</strong></div><div class="panel stat"><span>Analyses completed</span><strong>7</strong></div><div class="panel stat"><span>Matching jobs</span><strong>12</strong></div></section>
+<div class="panels"><section class="panel"><h2>Recent resumes</h2><ul class="list" id="recent"></ul></section>
+<aside class="panel"><h2>Profile completion</h2><div class="progress" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100"><b></b></div><small>72% complete (example)</small>
+<div class="shortcuts"><a class="btn" href="curriculo.html"><i data-i="plus"></i>New resume</a><button class="btn" data-soon="AI Analysis"><i data-i="sparkles"></i>Analyze a resume</button><button class="btn" data-soon="Job Matcher"><i data-i="target"></i>Find jobs</button></div></aside></div>
+</main></div><script src="js/main.js"></script><script src="js/dashboard.js"></script></body></html>

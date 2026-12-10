@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume Builder — PROXEN</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/curriculo.css"></head>
+<body data-page="resume">
+<header class="site-header"><div class="container nav"><a class="logo" href="dashboard.html"><span class="logo-mark"></span>PROXEN</a>
+<div class="bar-actions"><a class="btn btn-sm" href="dashboard.html">Dashboard</a><button class="btn btn-sm" id="saveBtn"><i data-i="save"></i>Save</button><button class="btn btn-primary btn-sm" id="pdfBtn"><i data-i="download"></i>Export PDF</button></div></div></header>
+<main class="container editor"><form class="form-col" id="form" novalidate>
+<section class="group"><h2>Personal details</h2><div class="two">
+<div class="field"><label for="fullName">Full name</label><input class="input" id="fullName" data-k="fullName"></div>
+<div class="field"><label for="email">Email</label><input class="input" id="email" type="email" data-k="email"></div>
+<div class="field"><label for="phone">Phone</label><input class="input" id="phone" type="tel" data-k="phone"></div>
+<div class="field"><label for="city">City and state</label><input class="input" id="city" data-k="city"></div></div></section>
+<section class="group"><h2>Professional summary</h2><div class="field"><textarea class="input" aria-label="Professional summary" data-k="summary"></textarea></div></section>
+<section class="group"><h2>Experience</h2><div data-list="exp"></div><button type="button" class="btn btn-sm" data-add="exp"><i data-i="plus"></i>Add experience</button></section>
+<section class="group"><h2>Education</h2><div data-list="edu"></div><button type="button" class="btn btn-sm" data-add="edu"><i data-i="plus"></i>Add education</button></section>
+<section class="group"><h2>Skills and languages</h2>
+<div class="field"><label for="skills">Skills (separated by commas)</label><input class="input" id="skills" data-k="skills"></div>
+<div class="field"><label for="langs">Languages (separated by commas)</label><input class="input" id="langs" data-k="langs"></div></section>
+<section class="group"><h2>Courses and certificates</h2><div data-list="cert"></div><button type="button" class="btn btn-sm" data-add="cert"><i data-i="plus"></i>Add course</button></section>
+<section class="group"><h2>Projects</h2><div data-list="proj"></div><button type="button" class="btn btn-sm" data-add="proj"><i data-i="plus"></i>Add project</button></section>
+</form><aside class="preview-col" aria-label="Resume preview"><div class="sheet" id="sheet"></div></aside></main>
+<script src="js/main.js"></script><script src="js/curriculo.js"></script></body></html>
